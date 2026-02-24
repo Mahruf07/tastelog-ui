@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd D:\\\\tastelog\\\\tastelog-ui:*)",
+      "Bash(cp:*)"
+    ]
+  }
+}
